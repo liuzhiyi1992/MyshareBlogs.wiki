@@ -7,3 +7,8 @@ Welcome to the Myshare wiki!
 - [Swift中的String和Character](https://github.com/liuzhiyi1992/Myshare/wiki/Swift%E4%B8%AD%E7%9A%84String%E5%92%8CCharacter) 关于String的使用和总结
 - [Ghost博客中使用highlight.js](https://github.com/liuzhiyi1992/Myshare/wiki/Ghost%E5%8D%9A%E5%AE%A2%E4%B8%AD%E4%BD%BF%E7%94%A8highlight.js)使用highlight.js使文章代码语法高亮
 - [在CentOS系统上搭建自己的Ghost博客](https://github.com/liuzhiyi1992/Myshare/wiki/%E5%9C%A8CentOS%E7%B3%BB%E7%BB%9F%E4%B8%8A%E6%90%AD%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84Ghost%E5%8D%9A%E5%AE%A2)记载个人成功在Centos6上搭建Ghost博客的详细步骤
+- [长按手势UILongPressGestureRecognizer 开始 结束(按下 抬起)](https://github.com/liuzhiyi1992/Myshare/wiki/%E9%95%BF%E6%8C%89%E6%89%8B%E5%8A%BFUILongPressGestureRecognizer-%E5%BC%80%E5%A7%8B-%E7%BB%93%E6%9D%9F(%E6%8C%89%E4%B8%8B-%E6%8A%AC%E8%B5%B7))利用代理和通知方式，监听UILongPressGestureRecognizer的开始于结束
+- [Swift Double Question Mark](https://github.com/liuzhiyi1992/Myshare/wiki/Swift-%E4%B8%AD%E7%9A%84%E5%8F%8C%E9%97%AE%E5%8F%B7-%3F%3F-Double-Question-Mark)Swift中的??双问号
+- [Swift中mutating的使用](https://github.com/liuzhiyi1992/Myshare/wiki/Swift%E4%B8%ADmutating%E7%9A%84%E4%BD%BF%E7%94%A8)
+- [Swift2后对optional value的安全处理](https://github.com/liuzhiyi1992/Myshare/wiki/Swift2%E5%90%8E%E5%AF%B9optional-value%E7%9A%84%E5%AE%89%E5%85%A8%E5%A4%84%E7%90%86%E2%80%94%E2%80%94%E6%85%8E%E7%94%A8%E9%97%AE%E5%8F%B7%E5%8F%B9%E5%8F%B7%22%3F!%22)为什么需要和如何有效消除swift项目里的"?!"
+- [说说objcRuntime的一些妙用](https://github.com/liuzhiyi1992/Myshare/wiki/%E8%AF%B4%E8%AF%B4objcRuntime%E7%9A%84%E4%B8%80%E4%BA%9B%E5%A6%99%E7%94%A8)class_addMethod，class_replaceMethod，method_getImplementation，object_getClass等知识点的混合应用，包含Method Swizzle
