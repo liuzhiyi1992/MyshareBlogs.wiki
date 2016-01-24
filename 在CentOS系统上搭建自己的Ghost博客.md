@@ -1,5 +1,5 @@
 <br>
->个人博客原文地址:http://zyden.vicp.cc/centos-ghost-blog/
+>个人博客原文地址:http://zyden.vicp.cc/centos-ghost-blog/  
 欢迎转载，请注明出处，谢谢
 
 
